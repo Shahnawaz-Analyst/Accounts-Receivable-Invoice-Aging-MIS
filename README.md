@@ -36,8 +36,9 @@ Structured 300-row invoice register (`INV-2026-1001` to `INV-2026-1300`) with fo
 ---
 
 ## Repository Contents
-* [`Accounts_Receivable_Invoice_Aging_MIS_Executive.xlsx`](Accounts_Receivable_Invoice_Aging_MIS.xlsx) — Complete 4-tab Excel MIS workbook.
-* `ar_dashboard.png`, `ar_summary.png`, `invoice_register.png` — Visual previews of the workbook tabs.
+* [`Accounts_Receivable_Invoice_Aging_MIS.xlsx`](Accounts_Receivable_Invoice_Aging_MIS.xlsx) — Complete 4-tab Excel MIS workbook containing dynamic formulas, lookup tools, charts, and dunning rules.
+* [`invoice_register_data.csv`](invoice_register_data.csv) — Clean 300-row CSV export of the `Invoice_Register` dataset so visitors can inspect the underlying invoice records, aging buckets, payment statuses, and follow-up logs directly in GitHub's browser viewer without downloading Excel first.
+* `AR Executive Dashboard.png`, `AR Summary & Lookup.png`, `Invoice Register.png` — Visual previews of the workbook tabs.
 
 ---
 
