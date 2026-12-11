@@ -9,7 +9,7 @@ An end-to-end **Accounts Receivable (AR) & B2B Invoice Aging Management Informat
 ### 1. Executive AR & Collection Risk Dashboard (`AR_Dashboard`)
 Features 8 executive decision KPIs (**Total Billed Receivables**, **Cash Realized**, **Outstanding Balance Due**, **Collection Efficiency**, **Total Overdue Exposure >0d**, **Critical Aging Risk >60 Days**, **DSO**, and **Disputed & Escalated Cash**) alongside 6 analytical charts.
 
-![AR Executive Dashboard](screenshots/ar_dashboard.png)
+![AR Executive Dashboard](AR%20Executive%20Dashboard.png)
 
 ---
 
