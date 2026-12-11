@@ -16,14 +16,14 @@ Features 8 executive decision KPIs (**Total Billed Receivables**, **Cash Realize
 ### 2. Automated AR Summary & Quick Invoice Lookup (`AR_Summary`)
 Formula-driven MIS tables (`COUNTIF`, `SUMIF`, `SUMIFS`, `AVERAGEIF`) covering **Aging Buckets**, **Collector Performance**, **B2B Client Exposure**, **Regional AR Risk**, **Follow-Up & Escalation Status**, and **Credit Terms**, plus a live **Quick Invoice Lookup** (`INDEX/MATCH` + Data Validation dropdown).
 
-![AR Summary and Lookup](ar_summary.png)
+![AR Summary and Lookup](AR%20Summary%20%26%20Lookup.png)
 
 ---
 
 ### 3. Centralized Invoice Register & Dunning Playbook (`Invoice_Register` & `Follow_Up_Playbook`)
 Structured 300-row invoice register (`INV-2026-1001` to `INV-2026-1300`) with formula-driven `Balance_Due`, `Days_Overdue`, `Aging_Bucket`, and `Payment_Status`, conditional formatting highlights, dropdown validation, follow-up dates, and an escalation playbook tab.
 
-![Invoice Register](invoice_register.png)
+![Invoice Register](Invoice%20Register.png)
 
 ---
 
@@ -36,7 +36,7 @@ Structured 300-row invoice register (`INV-2026-1001` to `INV-2026-1300`) with fo
 ---
 
 ## Repository Contents
-* [`Accounts_Receivable_Invoice_Aging_MIS_Executive.xlsx`](Accounts_Receivable_Invoice_Aging_MIS_Executive.xlsx) — Complete 4-tab Excel MIS workbook.
+* [`Accounts_Receivable_Invoice_Aging_MIS_Executive.xlsx`](Accounts_Receivable_Invoice_Aging_MIS.xlsx) — Complete 4-tab Excel MIS workbook.
 * `ar_dashboard.png`, `ar_summary.png`, `invoice_register.png` — Visual previews of the workbook tabs.
 
 ---
